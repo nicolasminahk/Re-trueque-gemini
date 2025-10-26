@@ -1,0 +1,7 @@
+{
+  "name": "Re-Trueque",
+  "description": "A mobile-first web application for swapping items with other users nearby, inspired by a Tinder-like swiping mechanism. Users can like or dislike items, and if a mutual like occurs, a match is created, enabling a chat to coordinate the exchange.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
